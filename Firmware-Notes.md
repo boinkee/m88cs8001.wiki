@@ -28,3 +28,19 @@ data.
    8    |`00 00 e1 83`| 0x83e10000 | jump target
   12    |`00 04 72 46`| 291398     | size of compressed data
   16    |`5d 00 00...`|            | compressed data
+
+## malloc internals
+
+For every allocated chunk at address p, we have the following structure:
+
+ address | type    | description
+---------|---------|----------------------------------------
+ p - 8   |  u32    | allocation size
+ p - 4   |  u32    | flags
+
+
+## References
+
+- [parse-parttable.py script](https://github.com/neuschaefer/m88cs8001/blob/main/tools/parse-parttable.py)
+  to list and extract flash partitions
+- [patch.py script](https://github.com/neuschaefer/m88cs8001/blob/main/tools/patch.py) to patch flash partitions
