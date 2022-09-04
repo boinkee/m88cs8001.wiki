@@ -29,6 +29,11 @@ data.
   12    |`00 04 72 46`| 291398     | size of compressed data
   16    |`5d 00 00...`|            | compressed data
 
+## Resource partition
+
+The `resource` partition contains strings used in the user interface, in UTF-16.
+The partition is LZMA compressed, like the `demo` partition.
+
 ## malloc internals
 
 For every allocated chunk at address p, we have the following structure:
@@ -37,6 +42,22 @@ For every allocated chunk at address p, we have the following structure:
 ---------|---------|----------------------------------------
  p - 8   |  u32    | allocation size
  p - 4   |  u32    | flags
+
+
+## bootrom protocol
+
+- send 0x00
+- receive 0x52 'R'
+- send RAM image; the first 4 bytes are `bf 9c 7d 5a`
+  - loaded at 0x9e800000
+  - entry point at 0x400 bytes offset
+
+
+## Partition data access
+
+- The main action happens in `data_manager_v2.c`
+- Partitions are identified by their 8-bit ID, such as 0x93 for the logo
+  partition and 0x8c for the resource partition.
 
 
 ## References
