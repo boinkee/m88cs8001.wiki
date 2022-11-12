@@ -18,10 +18,10 @@ This means that the size of the physical address space is effectively just 0x200
 `0x1e000000`|`0x9e000000`|`0xbe000000`|  4 MiB      | Presumably on-chip RAM
 `0x1e400000`|`0x9e400000`|`0xbe400000`|  4 MiB      | mirror of 0x1e000000
 `0x1f010000`|            |`0xbf010000`|             | SPI0 (read from the first register stalls the CPU)
-            |            |`0xbf100000`|             | [Interrupt controller](./Interrupts)
-            |            |`0xbf140000`|             |
-            |            |`0xbf156000`|             |
-            |            |`0xbf420000`|             | [JPEG engine](./JPEG)
-            |            |`0xbf540000`|             | [UART 0](./UART)
-            |            |`0xbf550000`|             | [UART 1](./UART)
-            |            |`0xbf5d0000`|             | [HDMI controller](./HDMI)
+&nbsp;      |            |`0xbf100000`|             | [Interrupt controller](./Interrupts)
+&nbsp;      |            |`0xbf140000`|             |
+&nbsp;      |            |`0xbf156000`|             |
+&nbsp;      |            |`0xbf420000`|             | [JPEG engine](./JPEG)
+&nbsp;      |            |`0xbf540000`|             | [UART 0](./UART)
+&nbsp;      |            |`0xbf550000`|             | [UART 1](./UART)
+&nbsp;      |            |`0xbf5d0000`|             | [HDMI controller](./HDMI)
