@@ -15,6 +15,7 @@
  0x0014 | u16   | RXLVL      | receive FIFO level (max. 64)
  0x0018 | u16   | BAUDDIV    | clock divisor, integer part
  0x001c | u16   | BAUDFRAC   | clock divisor, fractional part (in steps of 1/16)
+ 0x0024 | u16   | UNK24      |
  0x0100 | u16   | TX         | transmit data register
  0x0200 | u16   | RX         | receive data register
 

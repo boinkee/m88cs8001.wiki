@@ -11,6 +11,7 @@ Peripherals:
 - [[GPIO]]
 - [[UART]], [[SPI]], [[I2C]]
 - [[HDMI]], [[JPEG]]
+- [[USB]]
 
 Misc:
 - [[Firmware Notes]], [[Linux]]

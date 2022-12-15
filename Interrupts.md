@@ -25,8 +25,8 @@ They are used as follows:
   2     | 0x04  | --
   3     | 0x08  | --
   4     | 0x10  | external interrupt controller
-  5     | 0x20  | performance counter
-  6     | 0x40  | timer
+  5     | 0x20  | MIPS performance counter (`PerfCnt`)
+  6     | 0x40  | MIPS timer (`Count` / `Compare`)
   7     | 0x80  | --
 
 ## External interrupt controller
