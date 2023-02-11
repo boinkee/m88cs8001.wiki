@@ -15,5 +15,6 @@ Peripherals:
 
 Misc:
 - [[Firmware Notes]], [[Linux]]
+- [[Board: HS1168-8001]]
 - [[Frontpanel-(CT1642)]], [[Frontpanel-(FD650B-S)]]
 - [[Unclassified]]
