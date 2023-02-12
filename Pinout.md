@@ -8,15 +8,15 @@ counter-clockwise. Pin 1 is in the north-west corner.
 
  pin    | name        | description
 --------|-------------|----------------------------------------------------------
-    1   | Vcore       | 1.1V supply voltage
-    2   |             |
-    3   |             |
-    4   |             |
-    5   |             |
-    6   |             |
-    7   |             |
-    8   |             |
-    9   |             |
+   1    | Vcore       | 1.1V supply voltage
+   2    |             |
+   3    |             |
+   4    |             |
+   5    |             |
+   6    |             |
+   7    |             |
+   8    |             |
+   9    |             |
    10   |             |
    11   |             |
    12   |             |
