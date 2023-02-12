@@ -37,7 +37,7 @@ counter-clockwise. Pin 1 is in the north-west corner.
    27   |             |
    28   |             |
    29   |             |
-   30   | USB0_DM     |[USB] 0, D-
+   30   | USB0_DM     |[[USB]] 0, D-
    31   | USB0_DP     | USB 0, D+
    32   |             |
    33   |             |
