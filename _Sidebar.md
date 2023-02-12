@@ -13,8 +13,11 @@ Peripherals:
 - [[HDMI]], [[JPEG]]
 - [[USB]]
 
-Misc:
-- [[Firmware Notes]], [[Linux]]
+Hardware:
+- [[Pinout]]
 - [[Board: HS1168-8001]]
 - [[Frontpanel-(CT1642)]], [[Frontpanel-(FD650B-S)]]
+
+Misc:
+- [[Firmware Notes]], [[Linux]]
 - [[Unclassified]]
