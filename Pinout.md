@@ -8,16 +8,16 @@ counter-clockwise. Pin 1 is in the north-west corner.
 
  pin    | name        | description
 --------|-------------|----------------------------------------------------------
-   1    | Vcore       | 1.1V supply voltage
+   1    | V11         | 1.1V supply voltage
    2    |             |
-   3    |             |
-   4    |             |
-   5    |             |
-   6    |             |
-   7    |             |
-   8    |             |
-   9    |             |
-   10   |             |
+   3    | UART_RX     | UART 0 receive
+   4    | UART0_TX    | UART 0 transmit
+   5    | SPI0_CLK    | SPI 0 clock
+   6    | SPI0_MOSI   | SPI 0 MOSI
+   7    | SPI0_CS     | SPI 0 chip select
+   8    | SPI0_MISO   | SPI 0 MISO
+   9    | I2C2_DAT    |
+   10   | I2C2_CLK    |
    11   |             |
    12   |             |
    13   |             |
@@ -29,7 +29,7 @@ counter-clockwise. Pin 1 is in the north-west corner.
    19   |             |
    20   |             |
    21   |             |
-   22   |             |
+   22   | GPIO22(?)   | used for infrared input
    23   |             |
    24   |             |
    25   |             |
@@ -42,16 +42,16 @@ counter-clockwise. Pin 1 is in the north-west corner.
    32   |             |
    33   |             |
    34   |             |
-   35   |             |
+   35   | V33         | 3.3V
    36   |             |
    37   |             |
-   38   |             |
-   39   |             |
+   38   | REFCLK      | reference clock 27 MHz
+   39   | V33         | 3.3V
    40   |             |
    41   |             |
    42   |             |
    43   |             |
-   44   |             |
+   44   | V33         | 3.3V
    45   |             |
    46   |             |
    47   |             |
@@ -67,12 +67,12 @@ counter-clockwise. Pin 1 is in the north-west corner.
    57   | TMDS_D1_P   | TMDS data signal 1, positive
    58   | TMDS_D2_N   | TMDS data signal 2, negative
    59   | TMDS_D2_P   | TMDS data signal 2, positive
-   60   |             |
-   61   |             |
-   62   |             |
-   63   |             |
+   60   | V11         | 1.1V
+   61   | USB1_DM     | USB 1, D-
+   62   | USB1_DP     | USB 1, D+
+   63   | V33         | 3.3V
    64   |             |
-   65   |             |
+   65   | V33         | 3.3V
    66   |             |
    67   |             |
    68   |             |
