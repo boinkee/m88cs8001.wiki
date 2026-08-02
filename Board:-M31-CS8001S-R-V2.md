@@ -25,7 +25,7 @@ Below info is taken from ElectroMaster Link board.
 * One LNB input
 * 12v DC in (1.2amps)
 * "RS232" (uart?)
-<br>
+
 ![The processor](cs8001s-m88cs8001b-s.jpg)
 <br>
 ![4 Mib Winbond](cs8001s-winbond.jpg)
