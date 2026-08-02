@@ -16,6 +16,7 @@ Peripherals:
 Hardware:
 - [[Pinout]]
 - [[Board: HS1168-8001]]
+- [[Board: M31-CS8001S-R-V2]]
 - [[Frontpanel-(CT1642)]], [[Frontpanel-(FD650B-S)]]
 
 Misc:

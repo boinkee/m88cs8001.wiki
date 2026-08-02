@@ -11,3 +11,8 @@ All content in this wiki is published under the [CC-BY-4.0] license.
 ## References
 
 - [PremiumX FTA 521S Digital HD receiver (wiki)](https://github.com/neuschaefer/linux/wiki/M88CS8001-Sat-Receiver)
+
+
+
+
+(wiki fork from neuschaefer/m88cs8001.wiki)
