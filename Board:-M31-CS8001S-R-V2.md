@@ -14,8 +14,8 @@ Below info is taken from ElectroMaster Link board.
 <br>
 # General specifications
 
-* 32 Mb (4 Mib) Winbond 25Q32JVS1Q 1925
-* 256 Mb (32 Mib) Dram (assumed from system info)
+* 32 Mb (4 MB) Winbond 25Q32JVS1Q 1925
+* 256 Mb or 512 Mb (32 MB or 64 MB) Dram (assumed)
 * One IR port (MiniUSB)
 * Two USB ports
 * One HDMI interface
