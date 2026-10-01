@@ -28,10 +28,7 @@ Below info is taken from ElectroMaster Link board.
 * Although some may read RS232, it is UART. 
 * Voltage is 5v and if you use 3v3 you may not be able to send data.
 * GND connecting gnd here is necessary or you'll get pure garbage
-<br>
 * TX pin
-<br>
 * RX (say to your multimeter this aint gnd)
-<br>
 * Put your uart device to 5V or you will not be able to send data.
 
