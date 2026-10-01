@@ -5,7 +5,7 @@
 * KYOTO KY-2125
 * ElectroMaster Link
 * MATRIX X1
-* and many more...
+* and many more... (I suppose)
 
 This board has many variants with the same board name.
 Below info is taken from ElectroMaster Link board.
@@ -22,9 +22,16 @@ Below info is taken from ElectroMaster Link board.
 * One AV interface
 * One LNB input
 * 12v DC in (1.2amps)
-* "RS232" (uart?)
+* 3.5mm 5v UART
 
-![More detailed view](cs8001s-mb-zoom.jpg)
+## Uart pins
+* Although some may read RS232, it is UART. 
+* Voltage is 5v and if you use 3v3 you may not be able to send data.
+* GND connecting gnd here is necessary or you'll get pure garbage
 <br>
-Although it may say "RS232", it may be UART (it has 3 pins. which is not how rs232 works and NOT TESTED)
+* TX pin
+<br>
+* RX (say to your multimeter this aint gnd)
+<br>
+* Put your uart device to 5V or you will not be able to send data.
 
